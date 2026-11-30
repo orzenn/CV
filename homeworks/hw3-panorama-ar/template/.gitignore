@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+data/panorama/
+!data/ar/
+!data/parallax/
+!data/panorama_corridor/
+!out/
