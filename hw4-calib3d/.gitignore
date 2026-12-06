@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+out/
+external/
+*.zip
+!data/boards/
+!data/boards/*.jpg
+!data/23.jpg
